@@ -1,4 +1,3 @@
-# MailScheduler.API
 Web service to schedule the automatic sending of emails.
 The service shows the current status of the various schedules, and allows you to update them.
 Scheduling is only possible for authenticated users.
