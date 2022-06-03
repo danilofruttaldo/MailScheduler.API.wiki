@@ -27,3 +27,8 @@ Scheduling is only possible for authenticated users.
 
     npm run test
     npm run test:no reloading
+
+## Other commands
+
+    npm run build
+    npm run lint
